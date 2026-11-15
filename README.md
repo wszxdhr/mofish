@@ -1,5 +1,7 @@
 # mofish
 
+bash grab.sh  # fetch runtime deps
+
 ## Project setup
 ```
 npm install

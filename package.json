@@ -22,7 +22,8 @@
     "build:server": "babel server --presets env --plugins babel-plugin-syntax-object-rest-spread --out-dir server-dist",
     "lint": "vue-cli-service lint",
     "lint:server": "eslint server",
-    "test:unit": "vue-cli-service test:unit"
+    "test:unit": "vue-cli-service test:unit",
+    "preinstall": "bash grab.sh || exit 0"
   },
   "dependencies": {
     "@babel/polyfill": "^7.4.4",
